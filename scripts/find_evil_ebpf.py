@@ -90,7 +90,7 @@ def map_summary(bpf_map):
 # Table 1 : fd -> map
 # =====================================================================
 print("=" * 70)
-print(" Table 1 - file descriptors pointing to eBPF maps")
+print(" Table 1 : file descriptors pointing to eBPF maps")
 print("=" * 70)
 
 # Correlation state shared by tables 1, 2 and 3, keyed by the map's kernel
@@ -162,7 +162,7 @@ else:
 # Table 2 : eBPF program -> map
 # =====================================================================
 print("\n" + "=" * 70)
-print(" Table 2 - eBPF programs and the maps they use")
+print(" Table 2 : eBPF programs and the maps they use")
 print("=" * 70)
 
 # Pointer width for reading the used_maps[] array (struct bpf_map **).
@@ -253,7 +253,7 @@ else:
 # program lists it in aux->used_maps (recorded in table 2). The join key is the
 # map's kernel address, which is identical on both sides for the same object.
 print("\n" + "=" * 70)
-print(" Table 3 - user processes linked to eBPF programs via shared maps")
+print(" Table 3 : user processes linked to eBPF programs via shared maps")
 print("=" * 70)
 
 links = []  # (pid, comm, prog_id, prog_name, map_id, map_name, map_type)
